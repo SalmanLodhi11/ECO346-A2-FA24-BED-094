@@ -1,5 +1,5 @@
 # ECO346 Assignment 2 (Fall 2026), Section B
-**Registration number:** FA24-BED-094
+**Registration number:** FA24-BED-094 <br>
 **Focus country:** El Salvador (SLV)
 **Group:** El Salvador, West Bank and Gaza, Spain, Singapore, Iceland + Pakistan (benchmark)
 **Language:** Python. Code is in `code/`, figures (SVG) are in `figures/`.
